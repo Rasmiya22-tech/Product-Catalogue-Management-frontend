@@ -1,0 +1,143 @@
+/* Table Styling - Desktop */
+.modern-table {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.modern-table thead th {
+  background-color: #ff9900;
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 2px solid #ff9900;
+  padding: 12px 8px;
+}
+
+.modern-table tbody td {
+  vertical-align: middle;
+  text-align: center;
+  font-size: 0.95rem;
+  padding: 10px 8px;
+}
+
+.modern-table tbody tr:hover {
+  background-color: #ffe5e0;
+  transition: 0.3s;
+}
+
+/* Price & Quantity Badges */
+.price-badge {
+  display: inline-block;
+  background-color: #28a745;
+  color: #fff;
+  font-weight: 600;
+  padding:0px;
+  border-radius: 6px;
+  min-width: 65px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.quantity-badge {
+  display: inline-block;
+  background-color: #6c757d;
+  color: #fff;
+  font-weight: 600;
+  padding:0px;
+  border-radius: 6px;
+  min-width: 65px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Card Styling - Grid */
+.modern-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.modern-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.15);
+}
+
+.modern-card-img {
+  height: 160px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.no-image {
+  height: 160px;
+  background-color: #f1f1f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Titles & Description */
+.modern-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.modern-description {
+  font-size: 0.9rem;
+  color: #495057;
+  min-height: 40px;
+  max-height: 40px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.modern-category {
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin-top: auto;
+}
+
+/* Responsive Layout */
+@media (max-width: 767px) {
+  .desktop-view { display: none; }
+  .mobile-view { display: block; }
+
+  .modern-card-img {
+    height: 150px;
+  }
+
+  .modern-title { font-size: 0.95rem; }
+  .modern-description { font-size: 0.85rem; max-height: 36px; }
+  .modern-category { font-size: 0.8rem; }
+
+  .price-badge, .quantity-badge {
+    min-width: 60px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* Tablet view */
+  .modern-card-img { height: 150px; }
+  .modern-card { min-height: 300px; }
+  .modern-title { font-size: 1rem; }
+  .modern-description { font-size: 0.9rem; }
+}
+
+@media (min-width: 992px) {
+  .mobile-view { display: none; }
+  .desktop-view { display: table; }
+}

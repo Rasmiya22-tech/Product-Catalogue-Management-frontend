@@ -1,0 +1,116 @@
+
+.form-container {
+  margin-top: 90px; /* space below navbar */
+  margin-bottom: 40px;
+}
+
+/* Card */
+.modern-card {
+  border-radius: 16px;
+  padding: 30px 25px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Heading */
+.modern-heading {
+  font-size: 1.8rem;
+  color: #2b2b2b;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Upload Area */
+.upload-area {
+  border: 2px dashed #d0d0d5;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #fafafa, #f0f0f5);
+  margin-bottom: 20px;
+}
+
+.upload-area p {
+  margin-top: 8px;
+  font-weight: 500;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.upload-area.active {
+  border-color: #ff9900;
+  background: linear-gradient(135deg, #fff4e0, #ffe6b3);
+  box-shadow: 0 0 15px rgba(255, 153, 0, 0.3);
+}
+
+.upload-icon {
+  width: 48px;
+  opacity: 0.85;
+}
+
+.upload-preview {
+  max-width: 100%;
+  max-height: 180px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Form Fields */
+.form-control,
+.form-select {
+  border-radius: 8px;
+  height: 44px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.form-control:hover,
+.form-select:hover,
+.form-control:focus,
+.form-select:focus {
+  border-color: tomato;
+  box-shadow: 0 0 0 0.15rem rgba(255, 99, 71, 0.25);
+  outline: none;
+}
+
+
+.btn {
+  background: linear-gradient(135deg, #ff9900, #ffb733);
+  border: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  padding: 10px 0;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.gradient-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(255, 153, 0, 0.4);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+  .modern-card {
+    padding: 24px 20px;
+  }
+  .modern-heading {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .modern-card {
+    padding: 20px 16px;
+  }
+  .upload-preview {
+    max-height: 150px;
+  }
+  .modern-heading {
+    font-size: 1.4rem;
+  }
+}

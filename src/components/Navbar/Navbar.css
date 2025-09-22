@@ -1,0 +1,71 @@
+.modern-navbar {
+  background-color: #131921 !important;
+  /* dark blue */
+}
+
+/* Brand logo container */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Brand icon and text */
+.brand-icon {
+  width: 28px;
+  height: 28px;
+  color: #ff9900;
+  transition: all 0.2s ease;
+}
+
+.brand-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff9900;
+  transition: all 0.2s ease;
+}
+
+/* Profile display */
+.profile-display {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #fff;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.profile-icon {
+  width: 28px;
+  height: 28px;
+  transition: all 0.2s ease;
+}
+
+.profile-text {
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+
+  /* Shrink brand */
+  .brand-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .brand-text {
+    font-size: 1.1rem;
+  }
+
+
+  .profile-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .profile-text {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,102 @@
+.footer {
+  background: #131921; 
+  color: #fff;
+  padding: 40px 0 20px;
+}
+
+/* Brand */
+.footer-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ff9900;
+}
+
+.footer-icon {
+  width: 26px;
+  height: 26px;
+  color: #ff9900;
+}
+
+.footer-contact-icon {
+  color: #febd69;
+  font-size: 1.1rem;
+}
+
+/* Headings */
+.footer-heading {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #febd69; 
+}
+
+/* Text */
+.footer-text {
+  color: #f1f1f1;
+  font-size: 0.95rem;
+}
+
+/* Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #ddd;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+/* Divider */
+.footer-divider {
+  border-top: 4px solid rgba(255, 255, 255, 0.2);
+  margin: 20px 0;
+}
+
+/* Bottom */
+.footer-bottom {
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .footer-title {
+    font-size: 1.3rem;
+    text-align: center; /* Center brand name */
+  }
+
+  .footer-icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  /* Contact + Text */
+  .footer-text {
+    font-size: 0.85rem;
+    text-align: center; 
+    justify-content: center; 
+  }
+
+  /* Headings */
+  .footer-heading {
+    font-size: 1rem;
+    text-align: center; 
+  }
+
+  /* Quick Links */
+  .footer-links {
+    text-align: center; 
+  }
+}
